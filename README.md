@@ -49,5 +49,26 @@ Vamos precisar também do dio-agente:
 <pre>
 https://github.com/digitalinnovationone/dio-agent.git
 </pre>
-
-
+</br>
+</br>
+Após a instalação do Google Antigravity, e extrair os arquivos do DIO-AGENTE, vamos criar o projeto.
+</br>
+</br>
+Abra o Google Antigravity, no canto esquerdo na pasta com +, clique em novo projeto:
+</br>
+</br>
+<img width="1907" height="1010" alt="image" src="https://github.com/user-attachments/assets/77ebc239-a8b3-477b-8727-b71e669df541" />
+</br>
+</br>
+Navegue até a pasta onde foram extraído os arquivos da DIO-AGENTE e selecione:
+</br>
+</br>
+<img width="1907" height="1017" alt="image" src="https://github.com/user-attachments/assets/d7fa74d3-f34b-431f-afa2-db91a4499a9a" />
+</br>
+</br>
+Após uma simples pergunta podemos confirmar que o agente está configurado:
+</br>
+</br>
+<img width="1902" height="1013" alt="image" src="https://github.com/user-attachments/assets/40f95d96-890c-428a-9108-d646853f6695" />
+</br>
+</br>
