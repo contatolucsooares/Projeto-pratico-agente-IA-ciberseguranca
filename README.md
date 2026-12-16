@@ -28,4 +28,22 @@ Neste projeto prático, vamos configurar o DIO-AGENTE e implementar uma skill de
 Para rodar o DIO-AGENTE ou qualquer outro agente vamos precisar de um herness, que é a estrutura de suporte do modelo de inteligência artificial para que ele consiga agir na prática. Sozinho, um modelo de IA sabe apenas ler e escrever texto. É o harness que guarda a memória da tarefa, conecta as ferramentas (skills) para a IA usar, aplica regras de segurança e controla o passo a passo até o trabalho terminar. Na prática, ele é a engrenagem por trás que transforma uma IA que só conversa em um agente capaz de executar ações de verdade.
 </br>
 </br>
+Escolha um e siga a instalação da documentação oficial dele:
+</br>
+</br>
+Google Antigravity (recomendado)	https://antigravity.google/docs
+Claude Code	https://code.claude.com/docs
+Codex	https://developers.openai.com/codex
+OpenCode	https://opencode.ai/docs
+Hermes	https://hermes-agent.nousresearch.com/docs
+</br>
+</br>
+Nesse projeto pratico vamos utilizar o Google Antigravity, e para baixar é só utilizar o link acima.
+</br>
+</br>
+Vamos precisar também do dio-agente:
+<pre>
+https://github.com/digitalinnovationone/dio-agent.git
+</pre>
+
 
