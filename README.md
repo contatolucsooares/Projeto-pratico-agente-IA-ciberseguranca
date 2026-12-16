@@ -18,3 +18,10 @@
 ⚠️ O conteúdo deste repositório foi desenvolvido exclusivamente para fins educacionais e de aprendizado prático em ambiente controlado. O uso não autorizado dessas técnicas em sistemas de terceiros é ilegal.
 </br>
 </br>
+Um agente de IA é como um assistente digital que, além de conversar, coloca a mão na massa para resolver tarefas sozinho. o agente entende o seu objetivo e executa o trabalho na prática.
+Para conseguir fazer isso, ele combina capacidade de decisão com acesso a ferramentas, chamadas de habilidades ou skills. Na prática, se você pedir para ele checar a segurança de um arquivo, ele mesmo escolhe a ferramenta certa, faz a análise e entrega o resultado pronto, sem precisar que você dê instruções a cada passo.
+</br>
+</br>
+Neste projeto prático, vamos configurar o DIO-AGENTE e implementar uma skill de cibersegurança.
+</br>
+</br>
