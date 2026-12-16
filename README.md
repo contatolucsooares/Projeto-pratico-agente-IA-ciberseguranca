@@ -18,10 +18,14 @@
 ⚠️ O conteúdo deste repositório foi desenvolvido exclusivamente para fins educacionais e de aprendizado prático em ambiente controlado. O uso não autorizado dessas técnicas em sistemas de terceiros é ilegal.
 </br>
 </br>
-Um agente de IA é como um assistente digital que, além de conversar, coloca a mão na massa para resolver tarefas sozinho. o agente entende o seu objetivo e executa o trabalho na prática.
+Um agente de IA é como um assistente que, além de conversar, coloca a mão na massa para resolver tarefas sozinho. o agente entende o seu objetivo e executa o trabalho na prática.
 Para conseguir fazer isso, ele combina capacidade de decisão com acesso a ferramentas, chamadas de habilidades ou skills. Na prática, se você pedir para ele checar a segurança de um arquivo, ele mesmo escolhe a ferramenta certa, faz a análise e entrega o resultado pronto, sem precisar que você dê instruções a cada passo.
 </br>
 </br>
 Neste projeto prático, vamos configurar o DIO-AGENTE e implementar uma skill de cibersegurança.
 </br>
 </br>
+Para rodar o DIO-AGENTE ou qualquer outro agente vamos precisar de um herness, que é a estrutura de suporte do modelo de inteligência artificial para que ele consiga agir na prática. Sozinho, um modelo de IA sabe apenas ler e escrever texto. É o harness que guarda a memória da tarefa, conecta as ferramentas (skills) para a IA usar, aplica regras de segurança e controla o passo a passo até o trabalho terminar. Na prática, ele é a engrenagem por trás que transforma uma IA que só conversa em um agente capaz de executar ações de verdade.
+</br>
+</br>
+
