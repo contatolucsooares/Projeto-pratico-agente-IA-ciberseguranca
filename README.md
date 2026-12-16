@@ -72,3 +72,15 @@ Após uma simples pergunta podemos confirmar que o agente está configurado:
 <img width="1902" height="1013" alt="image" src="https://github.com/user-attachments/assets/40f95d96-890c-428a-9108-d646853f6695" />
 </br>
 </br>
+Com o agente configurado e testado, agora vamos para parte principal, que é criar uma nova skill voltada para cibersegurança. Vou utilizar o VS CODE para criar a pasta e incluir as informações necessárias.
+</br>
+</br>
+Dentro da pasta do agente, vamos criar uma nova pasta dentro de skill, como nome vulnerability-analysis:
+</br>
+</br>
+<pre>
+Cada pasta dentro de skill representa uma habilidade do agente.
+</pre>
+<img width="1905" height="1016" alt="image" src="https://github.com/user-attachments/assets/6a36550a-8fee-4f31-a82e-84f251b9e655" />
+</br>
+</br>
