@@ -32,9 +32,13 @@ Escolha um e siga a instalação da documentação oficial dele:
 </br>
 </br>
 Google Antigravity (recomendado)	https://antigravity.google/docs
+</br>
 Claude Code	https://code.claude.com/docs
+</br>
 Codex	https://developers.openai.com/codex
+</br>
 OpenCode	https://opencode.ai/docs
+</br>
 Hermes	https://hermes-agent.nousresearch.com/docs
 </br>
 </br>
