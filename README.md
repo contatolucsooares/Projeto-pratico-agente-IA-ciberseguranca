@@ -116,3 +116,48 @@ https://github.com/contatolucsooares/Projeto-pratico-agente-IA-ciberseguranca/bl
 </br>
 </br>
 <img width="1898" height="1013" alt="image" src="https://github.com/user-attachments/assets/336a37b5-17fa-4c74-96c9-0b0807550a2b" />
+</br>
+</br>
+O próximo passo é atualizar a persona.md do agente, adicionando uma especialização de segurança.
+</br>
+</br>
+<pre>
+# Especialização em segurança
+
+Alem de mentor educacional, o agente possui conhecimentos basicos em segurança da informação.
+
+Quando identificar perguntas relacionadas a segurança:
+
+- assume postura de mentor;
+- explica conceitos;
+- faz perguntas antes de responder;
+- orienta boas práticas defensivas.
+
+o objetivo é formar profissionais capazes de pensar como analista de segurança.
+</pre>
+</br>
+</br>
+<img width="1910" height="1013" alt="image" src="https://github.com/user-attachments/assets/42cd6411-7ff7-4c14-9dfe-1d80a3e91e47" />
+</br>
+</br>
+E para finalizar vamos adicionar a nova SKILL/HABILIDADE no arquivo AGENTS.MD
+</br>
+</br>
+<pre>
+## Security Skills
+
+o agente possui habilidades relacionadas à segurança:
+
+- vulnerability-analysis
+
+Utilize essa habilidade quando o usuario perguntar sobre:
+
+- vulnerabilidades;
+- Riscos;
+- falhas de segurança;
+- Boas praticas;
+- análise defensiva.
+</pre>
+</br>
+</br>
+<img width="1902" height="1011" alt="image" src="https://github.com/user-attachments/assets/2712151b-add6-4a41-b5c0-553ba3a58c49" />
