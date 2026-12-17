@@ -90,5 +90,13 @@ Dentro da pasta que criamos vamos criar dois arquivos, README.MD e SKILL.MD.
 <pre>
 Dentro do README.MD especificamos o objetivo e o fluxo.
 </pre>
-<img width="1905" height="1017" alt="image" src="https://github.com/user-attachments/assets/c1874ef5-5e49-4acc-ac5c-4893833a3ac2" />
+<img width="1902" height="1016" alt="image" src="https://github.com/user-attachments/assets/3ac80c43-d59f-4480-b250-791ca2c11e1d" />
+</br>
+</br>
+Agora vamos adicionar as novas habilidades do agente no SKILL.MD
+</br>
+</br>
+<pre>
+
+</pre>
 
