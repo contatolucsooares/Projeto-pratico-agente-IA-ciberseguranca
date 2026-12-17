@@ -111,7 +111,7 @@ Precisamos criar um arquivo na pasta knowledge para que o agente tenha uma base 
 </br>
 </br>
 <pre>
-  
+https://github.com/contatolucsooares/Projeto-pratico-agente-IA-ciberseguranca/blob/main/SECURITY.MD
 </pre>
 </br>
 </br>
