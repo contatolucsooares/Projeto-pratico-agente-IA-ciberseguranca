@@ -107,3 +107,12 @@ Essa nova habilidade do agente tem como o objetivo de analisar vulnerabilidades 
 <img width="1907" height="1016" alt="image" src="https://github.com/user-attachments/assets/18b9975d-9e41-45f4-8c8a-537a905923bd" />
 </br>
 </br>
+Precisamos criar um arquivo na pasta knowledge para que o agente tenha uma base de conhecimento sobre segurança da informação como referência para fundamentar suas respostas e manter consistência técnica. Criei o arquivo com o nome security.md, e as informações podem ser analisadas no link abaixo.
+</br>
+</br>
+<pre>
+  
+</pre>
+</br>
+</br>
+<img width="1898" height="1013" alt="image" src="https://github.com/user-attachments/assets/336a37b5-17fa-4c74-96c9-0b0807550a2b" />
