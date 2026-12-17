@@ -97,6 +97,13 @@ Agora vamos adicionar as novas habilidades do agente no SKILL.MD
 </br>
 </br>
 <pre>
-
+https://github.com/contatolucsooares/Projeto-pratico-agente-IA-ciberseguranca/blob/main/SKILL.MD
 </pre>
-
+</br>
+</br>
+Essa nova habilidade do agente tem como o objetivo de analisar vulnerabilidades e riscos de segurança com foco defensivo e didático, mostrando o raciocínio por trás de cada etapa em vez de apenas apontar problemas.
+</br>
+</br>
+<img width="1907" height="1016" alt="image" src="https://github.com/user-attachments/assets/18b9975d-9e41-45f4-8c8a-537a905923bd" />
+</br>
+</br>
