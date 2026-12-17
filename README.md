@@ -84,3 +84,11 @@ Cada pasta dentro de skill representa uma habilidade do agente.
 <img width="1905" height="1016" alt="image" src="https://github.com/user-attachments/assets/6a36550a-8fee-4f31-a82e-84f251b9e655" />
 </br>
 </br>
+Dentro da pasta que criamos vamos criar dois arquivos, README.MD e SKILL.MD.
+</br>
+</br>
+<pre>
+Dentro do README.MD especificamos o objetivo e o fluxo.
+</pre>
+<img width="1905" height="1017" alt="image" src="https://github.com/user-attachments/assets/c1874ef5-5e49-4acc-ac5c-4893833a3ac2" />
+
